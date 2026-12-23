@@ -1,0 +1,22 @@
+{
+  "store": {
+    "name": "KS SPORT",
+    "tagline": "Toko Perlengkapan Olahraga Terlengkap",
+    "logoUrl": "https://contoh.com/logo-ks-sport.png",
+    "address": "Citra Raya Tangerang S01A/55",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Citra+Raya+Tangerang",
+    "whatsapp": "6285117567656",
+    "bank": "BANK BCA",
+    "accountNumber": "8880272404",
+    "accountHolder": "KEVIN SALIM"
+  },
+  "products": [
+    {
+      "id": "p-1",
+      "name": "Knee Support Pro",
+      "price": 85000,
+      "imageUrl": "https://contoh.com/knee-support.jpg",
+      "variants": ["Merah", "Hijau"]
+    }
+  ]
+}
